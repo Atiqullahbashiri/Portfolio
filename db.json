@@ -1,0 +1,83 @@
+{
+  "cards": [
+    {
+      "id": "1",
+      "title": "HTML5",
+      "description": "Master the structure of the web using semantic HTML.",
+      "image": "https://img.icons8.com/color/256/html-5--v1.png",
+      "FullDescrip":"Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML.Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML.Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML."
+    },
+    {
+      "id": "2",
+      "title": "CSS3",
+      "description": "Style your websites with modern CSS3 techniques.",
+      "image": "https://img.icons8.com/color/256/css3.png",
+            "FullDescrip":"Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML.Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML.Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML."
+
+    },
+    {
+      "id": "3",
+      "title": "JavaScript",
+      "description": "Add interactivity and logic to your web applications.",
+      "image": "https://img.icons8.com/color/256/javascript--v1.png",
+            "FullDescrip":"Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML.Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML.Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML."
+
+    },
+    {
+      "id": "4",
+      "title": "ReactJS",
+      "description": "Build dynamic, component-based UIs using React.",
+      "image": "https://img.icons8.com/color/256/react-native.png",
+            "FullDescrip":"Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML.Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML.Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML."
+
+    },
+    {
+      "id": "5",
+      "title": "TailwindCSS",
+      "description": "Create responsive and fast designs using utility-first CSS.",
+      "image": "https://img.icons8.com/color/256/tailwindcss.png",
+            "FullDescrip":"Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML.Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML.Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML."
+
+    },
+    {
+      "id": "6",
+      "title": "Node.js",
+      "description": "Run JavaScript on the server and build scalable APIs.",
+      "image": "https://img.icons8.com/color/256/nodejs.png",
+            "FullDescrip":"Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML.Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML.Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML."
+
+    },
+    {
+      "id": "7",
+      "title": "MongoDB",
+      "description": "A NoSQL database for modern, data-driven applications.",
+      "image": "https://img.icons8.com/color/256/mongodb.png",
+            "FullDescrip":"Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML.Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML.Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML."
+
+    },
+    {
+      "id": "8",
+      "title": "Bootstrap",
+      "description": "Front-end framework for building responsive websites.",
+      "image": "https://img.icons8.com/color/256/bootstrap.png",
+            "FullDescrip":"Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML.Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML.Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML."
+
+    },
+    {
+      "id": "9",
+      "title": "Git",
+      "description": "Version control system for tracking changes in code.",
+      "image": "https://img.icons8.com/color/256/git.png",
+            "FullDescrip":"Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML.Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML.Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML."
+
+    },
+    {
+      "id": "10",
+      "title": "GitHub",
+      "description": "Host and collaborate on code repositories.",
+      "image": "https://img.icons8.com/fluency/256/github.png",
+            "FullDescrip":"Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML.Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML.Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML. Master the structure of the web using semantic HTML."
+ 
+    }
+  ]
+}
